@@ -1,0 +1,28 @@
+{
+  "film": {
+    "title": "MSFC BLDG 4200 Implosion",
+    "page": "https://images.nasa.gov/details/MSFC_BLDG_4200_Implosion",
+    "file": "https://images-assets.nasa.gov/video/MSFC_BLDG_4200_Implosion/MSFC_BLDG_4200_Implosion~orig.mp4"
+  },
+  "by": "NASA Marshall Space Flight Center, 29 October 2022",
+  "licence": "Public domain",
+  "public_domain": true,
+  "record": "NASA says that its films generally are not subject to copyright in the United States, and asks to be named as the source: https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "used": {"between_s": [106, 120], "seconds": 10.0, "fps": 30},
+  "clip": {
+    "path": "match/clip.mp4",
+    "bytes": 32499456,
+    "sha256": "e9e197504e58e97176103baddfea1f2fcabac1507eb334c1b5bfcc51d7480290"
+  },
+  "from_film": [
+    "match/plate.png",
+    "match/plate_first.png",
+    "match/plate_view.png",
+    "match/front.png",
+    "match/front.npz",
+    "match/clean.npy",
+    "match/tracks.npz"
+  ],
+  "only_with_clip": ["match/clean.npy", "match/plate_first.png", "match/plate_view.png", "match/tracks.npz"],
+  "without_film": "Build the set once, `blender -b --python shots/frameblast/build_set.py`: it then takes the still plate, without the film's own mist at the left and right edge. With match/clip.mp4 there, run `python3 shots/frameblast/moving_plate.py` first: it makes match/plate/ (300 pictures, 1.4 GB)."
+}

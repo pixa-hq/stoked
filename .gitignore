@@ -1,0 +1,13 @@
+/target
+/out
+.stoked/
+*.blend1
+.DS_Store
+__pycache__/
+*.scene.json
+*.pyc
+/shots/dump/plates/
+/shots/*/match/plate/
+# `stoked match` writes its tool here anew at every call. The shots in this project use io/blender/footage.py itself.
+/shots/*/match/tools/
+/shots/*/match/footage.py

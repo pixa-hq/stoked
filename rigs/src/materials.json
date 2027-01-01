@@ -1,0 +1,16 @@
+{
+"silk":        {"kind": "cloth", "weight": 0.06,  "stretch": 1500, "poisson": 0.2, "bend": 2e-6, "thickness": 0.001,  "damp": 0.0005, "damp_bend": 0.005, "porous": 0.3},
+"cotton":      {"kind": "cloth", "weight": 0.15,  "stretch": 2000, "poisson": 0.2, "bend": 1e-5, "thickness": 0.0015, "damp": 0.001,  "damp_bend": 0.01, "porous": 0.2},
+"nylon":       {"kind": "cloth", "weight": 0.13,  "stretch": 4000, "poisson": 0.2, "bend": 1.5e-5, "thickness": 0.001, "damp": 0.0005, "damp_bend": 0.005, "porous": 0.05},
+"wool":        {"kind": "cloth", "weight": 0.3,   "stretch": 800,  "poisson": 0.2, "bend": 3e-5, "thickness": 0.003,  "damp": 0.002,  "damp_bend": 0.03, "porous": 0.35},
+"canvas":      {"kind": "cloth", "weight": 0.5,   "stretch": 15000, "poisson": 0.2, "bend": 4e-4, "thickness": 0.0015, "damp": 0.001, "damp_bend": 0.01, "porous": 0.03},
+"leather":     {"kind": "cloth", "weight": 0.9,   "stretch": 10000, "poisson": 0.35, "bend": 1.5e-3, "thickness": 0.002, "damp": 0.003, "damp_bend": 0.03, "porous": 0},
+"foil":        {"kind": "cloth", "weight": 0.07,  "stretch": 20000, "poisson": 0.33, "bend": 1e-4, "thickness": 0.0008, "damp": 0.0005, "damp_bend": 0.005, "porous": 0, "sets": 0.009},
+"rubber sheet":{"kind": "cloth", "weight": 1.1,   "stretch": 2000, "poisson": 0.49, "bend": 2.2e-4, "thickness": 0.001, "damp": 0.003, "damp_bend": 0.02, "porous": 0},
+"rope":        {"kind": "rope",  "weight": 0.08,  "stretch": 40000, "bend": 2e-3, "thickness": 0.012, "damp": 0.002, "damp_bend": 0.03},
+"steel cable": {"kind": "rope",  "weight": 0.4,   "stretch": 4e6,  "bend": 0.05, "thickness": 0.01, "damp": 0.0005, "damp_bend": 0.01},
+"soft rubber": {"kind": "solid", "weight": 1100,  "stretch": 5e5,  "poisson": 0.48, "thickness": 0.002, "damp": 0.002},
+"flesh":       {"kind": "solid", "weight": 1050,  "stretch": 3e4,  "poisson": 0.48, "thickness": 0.002, "damp": 0.01},
+"jelly":       {"kind": "solid", "weight": 1050,  "stretch": 5e3,  "poisson": 0.48, "thickness": 0.002, "damp": 0.003},
+"foam":        {"kind": "solid", "weight": 40,    "stretch": 5e4,  "poisson": 0.1,  "thickness": 0.002, "damp": 0.02}
+}

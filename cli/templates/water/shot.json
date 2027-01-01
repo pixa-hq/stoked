@@ -1,0 +1,5 @@
+{
+  "scene": "set.blend",
+  "look": {"exposure": 0.95, "haze": 0.3, "film": 0.25, "shutter": 0.5},
+  "steps": {"water": {"do": "water", "program": "water.metal"}}
+}

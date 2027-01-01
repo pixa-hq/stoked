@@ -1,0 +1,6 @@
+{
+  "scene": "set.blend",
+  "look": {"exposure": 1.0, "glare": 0.0, "haze": 1.0, "film": 0.9, "white": [0.611, 1.0, 0.861], "black": [0.0, 0.165, 0.11]},
+  "steps": {"avalanche": {"do": "gas", "program": "snow.metal"},
+            "far": {"do": "gas", "program": "far.metal"}}
+}

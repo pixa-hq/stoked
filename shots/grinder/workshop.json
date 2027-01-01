@@ -1,0 +1,73 @@
+{
+  "format": "stoked.shot/1",
+  "id": "grinder",
+  "scene": "scene_workshop.json",
+  "camera": "/Set/Track",
+  "check_camera": "/Set/Reverse",
+  "fps": [
+    24,
+    1
+  ],
+  "frames": [
+    1001,
+    1096
+  ],
+  "shutter_frames": [
+    -0.25,
+    0.25
+  ],
+  "seed": 712,
+  "colliders": [
+    "/Set/Floor",
+    "/Set/Wall",
+    "/Set/BenchTop",
+    "/Set/Leg0",
+    "/Set/Leg1",
+    "/Set/Leg2",
+    "/Set/Leg3",
+    "/Set/Vise",
+    "/Set/JawFront",
+    "/Set/JawBack",
+    "/Set/Beam",
+    "/Set/Crate",
+    "/Set/Bottle",
+    "/Set/ShelfA",
+    "/Set/ShelfB",
+    "/Set/Grinder/Guard",
+    "/Set/Grinder/Head",
+    "/Set/Grinder/Collar",
+    "/Set/Grinder/Body",
+    "/Set/Grinder/SideHandle"
+  ],
+  "effects": {
+    "sparks": {
+      "rig": "builtin/sparks@1",
+      "source": "/Set/Grinder/Disc",
+      "against": "/Set/Beam",
+      "contact_distance_m": 0.002,
+      "birth_windows": [
+        [
+          1013,
+          1040,
+          2800
+        ],
+        [
+          1041,
+          1064,
+          2001
+        ]
+      ],
+      "inherit": 0.6,
+      "cone_deg": 13,
+      "lift_deg": 7,
+      "carbon": 0.35,
+      "emission_ev": 2,
+      "cast_light_ev": 2.8,
+      "swerve": 0.1,
+      "speed_scale": [
+        0.45,
+        1.05
+      ]
+    }
+  }
+}

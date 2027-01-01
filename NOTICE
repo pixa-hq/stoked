@@ -1,0 +1,19 @@
+Stoked
+Copyright 2026 The Stoked authors
+
+Licensed under the Apache License, Version 2.0; see LICENSE.
+
+Some files are made from films by others. The license above does not cover them.
+
+shots/fieldblast/match/plate.png, front.png, front.npz
+    Made from "Disposal of an air-dropped bomb FAB-250 in Zaporizhzhia Oblast,
+    2024-09-27 (000)" by the State Emergency Service of Ukraine, by way of
+    Wikimedia Commons, and changed (combined, cut out, measured).
+    Creative Commons Attribution 4.0: https://creativecommons.org/licenses/by/4.0/
+    Source: shots/fieldblast/footage.json
+
+shots/avalanche, shots/flume, shots/frameblast, shots/surge, shots/ttower
+(files in match/) and docs/pictures/tower.jpg, docs/pictures/rea-vfx.jpg, docs/pictures/surge.jpg
+    Made from films in the public domain by the U.S. National Park Service, the
+    U.S. Geological Survey, NASA, and the Bureau of Land Management. Sources:
+    footage.json in each folder.

@@ -1,0 +1,6 @@
+{"shot": "collapse.json", "last": 1060, "checks": [
+  {"what": "nothing is loaded beyond its strength before a charge goes off", "value": "fall/standing/over", "max": 0, "from": "physics", "if_not": "`strength` of the `rigid` step"},
+  {"what": "the tower stands until the first charge", "value": "breaks amount", "frame": 1009, "max": 0, "from": "physics", "if_not": "`strength`; then `frame` of the first of the `charges`"},
+  {"what": "it breaks up as it did", "value": "breaks amount", "min": 5790, "max": 8850, "from": "spread", "if_not": "`toughness`: more keeps larger blocks"},
+  {"what": "it comes down as fast as it did", "value": "pieces height", "frame": 1060, "min": 7.17, "max": 8.53, "from": "spread", "if_not": "`crush` and the boxes of the `charges`"}
+]}

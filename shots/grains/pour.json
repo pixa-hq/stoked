@@ -1,0 +1,10 @@
+{
+  "scene": "pour.blend",
+  "look": {"exposure": 1.0, "haze": 0.3},
+  "steps": {
+    "sand": {
+      "do": "grains", "cell": 0.012, "min": [-1.0, -1.0, -0.06], "size": [2.0, 2.0, 1.44], "grip": 0.6,
+      "from": {"spout": {"of": ["/Set/Spout"], "is": "dry_sand", "speed": [0, 0, -1.0], "pour": [1, 72], "soft": 0.05, "color": [0.5, 0.36, 0.2]}}
+    }
+  }
+}

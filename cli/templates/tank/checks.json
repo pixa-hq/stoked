@@ -1,0 +1,8 @@
+{"shot": "NAME.json", "last": 60, "checks": [
+  {"what": "the water loads the wall past its strength", "value": "fall/standing/hardest", "min": 1, "from": "physics", "if_not": "`strength` of the `rigid` step lower, or `DEEP` in build_set.py larger"},
+  {"what": "the wall breaks", "value": "breaks amount", "min": 50, "from": "physics", "if_not": "`toughness` of the `rigid` step lower; then `strength`"},
+  {"what": "the flood carries things off", "value": "pieces moved", "min": 30, "from": "physics", "if_not": "`densities` of the `rigid` step; then more water, `DEEP` in build_set.py"},
+  {"what": "no water shoots out from between pieces", "value": "fall/pushed/fastest_mps", "max": 15, "from": "physics", "if_not": "`exchanges` and `steps` of the `rigid` step twice as many"},
+  {"what": "no cell is crammed with water", "value": "water/fullest_cell", "max": 255, "from": "physics", "if_not": "walls at least two cells thick, or a smaller `cell`"},
+  {"what": "every pressure is solved", "value": "water/pressure_unfinished_steps", "max": 0, "from": "physics", "if_not": "`cell` 5 % larger or smaller"}
+]}

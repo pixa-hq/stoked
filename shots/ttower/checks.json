@@ -1,0 +1,9 @@
+{"shot": "ttower.json", "last": 216, "may_cross": [["/Set/Tower/Deck*", "/Set/Tower/Leg*"]], "checks": [
+  {"what": "the tower stands before the blast; only the hinge that is weak on purpose, `Core.5` on its support, is overloaded", "value": "fall/standing/over", "max": 1, "from": "physics", "if_not": "`stronger` of the crossbars, posts and chords it names"},
+  {"what": "the sheet over the cut hangs until the blast", "value": "tear/standing/over", "max": 0, "from": "physics", "if_not": "`strength` of `tear`"},
+  {"what": "the fall makes no energy", "value": "fall/energy/balance", "min": 0.9, "max": 1.1, "from": "physics", "if_not": "`steps` of `fall`"},
+  {"what": "every stress solve finds an answer", "value": "fall/stress/broken_down", "max": 0, "from": "physics", "if_not": "`rounds` of `fall`"},
+  {"what": "it breaks up as it did", "value": "breaks amount", "min": 3270, "max": 3810, "from": "spread", "if_not": "`stronger` and `steel` of `EndChord`, `EndPost`, `EndCross`"},
+  {"what": "it breaks where it did", "value": "breaks height", "min": 6.1, "max": 6.62, "from": "spread", "if_not": "the blocks `Row.98` and `Row.99` in build_set.py"},
+  {"what": "as much comes loose as did", "value": "pieces moved", "min": 640, "max": 870, "from": "spread", "if_not": "`debris` of `fall`"}
+]}

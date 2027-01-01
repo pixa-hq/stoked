@@ -1,0 +1,23 @@
+{
+  "film": {"title": "smoketown.mpg"},
+  "by": "National Institute of Standards and Technology (NIST)",
+  "licence": "Work of the US government, but no statement for this film was found",
+  "public_domain": false,
+  "record": "The file lay on nist.gov and is gone from there; the Wayback Machine has it as smoketown.mpg",
+  "used": {"from_s": 6.55, "seconds": 6.0, "fps": 24},
+  "clip": {
+    "path": "match/clip.mp4",
+    "bytes": 8403153,
+    "sha256": "bc6c50e55e9111cf62f25f3786368c5fda8f35528867d737dc692fb5dc40c31b"
+  },
+  "from_film": [
+    "match/plate.png",
+    "match/clean.npy",
+    "match/late.npy",
+    "match/target.npy",
+    "match/paint.npy",
+    "match/tracks.npz",
+    "set.blend"
+  ],
+  "without_film": "Cannot be drawn: plate, wall colors and set are made from the film. REFERENCE.md says in which order. room.metal and roof.metal serve as examples of fire in a building."
+}

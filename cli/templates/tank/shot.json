@@ -1,0 +1,14 @@
+{
+  "scene": "set.blend",
+  "look": {"exposure": 0.95, "haze": 0.3, "film": 0.25, "shutter": 0.5},
+  "steps": {
+    "pieces": {"do": "fracture", "of": ["/Set/Wall", "/Set/Crate*", "/Set/Plank*"], "size": 0.36, "seed": 3, "uneven": 0.5, "inside": [1.25, 1.2, 1.15], "rough": 0.01, "whole": ["/Set/Crate*", "/Set/Plank*"]},
+    "fall": {
+      "do": "rigid", "pieces": "pieces", "on": ["/Set/Ground", "/Set/TankLeft", "/Set/TankRight", "/Set/TankBack", "/Set/KerbLeft", "/Set/KerbRight"],
+      "pushed_by": "water", "density": 1900, "densities": {"/Set/Crate*": 260, "/Set/Plank*": 550},
+      "strength": 5.0e5, "shear": 7.5e5, "toughness": 0.03, "friction": 0.5, "steps": 8,
+      "riders": ["/Set/Boards*"]
+    },
+    "water": {"do": "water", "program": "water.metal"}
+  }
+}

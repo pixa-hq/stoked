@@ -1,0 +1,13 @@
+{
+    "scene": "set.blend",
+    "look": {"exposure": 0.8},
+    "steps": {
+        "flag": {"do": "cloth",
+            "of": {"/Set/Flag cage": {"like": "nylon", "bend": 0.0001, "skin": 0.01, "hem": 0.02, "crease": 0.02, "damp": 0.0001, "damp_bend": 0.0015}},
+            "wear": {"/Set/Flag": "/Set/Flag cage"},
+            "on": ["/Set/Pole"],
+            "hold": [{"near": [-0.4737, 2.7096, 4.8443], "within": 0.012}, {"near": [-0.4737, 2.7096, 3.9303], "within": 0.012}],
+            "wind": {"speed": [3.77, 2.64, 0], "gust": 0.15, "size": 1.5, "cling": 0.2},
+            "before": 48}
+    }
+}

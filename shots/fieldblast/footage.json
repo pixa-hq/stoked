@@ -1,0 +1,22 @@
+{
+  "film": {
+    "title": "Disposal of an air-dropped bomb FAB-250 in Zaporizhzhia Oblast, 2024-09-27 (000)",
+    "page": "https://commons.wikimedia.org/wiki/File:Disposal_of_an_air-dropped_bomb_FAB-250_in_Zaporizhzhia_Oblast,_2024-09-27_(000).webm",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Disposal_of_an_air-dropped_bomb_FAB-250_in_Zaporizhzhia_Oblast%2C_2024-09-27_%28000%29.webm",
+    "bytes": 51235742,
+    "sha1": "8a9d23eb2ee768eef43be2f450fd717b07007feb"
+  },
+  "by": "State Emergency Service of Ukraine",
+  "licence": "CC BY 4.0",
+  "public_domain": false,
+  "record": "Commons",
+  "used": {"from_s": 53.6, "seconds": 5.4, "fps": 25},
+  "clip": {
+    "path": "match/clip.mp4",
+    "bytes": 10262720,
+    "sha256": "b7111fac89c36baed0e28c4a8940fd3e1846d5c210d21f3404bc8dffa15f096e"
+  },
+  "from_film": ["match/plate.png", "match/front.png", "match/front.npz", "match/front_view.png", "match/tracks.npz"],
+  "only_with_clip": ["match/front_view.png", "match/tracks.npz"],
+  "without_film": "Draws with match/plate.png and match/front.png, which are made from the film and stay under its licence. Without them, cut match/clip.mp4 again (`stoked match camera`, with hints.json) and run make_plate.py."
+}

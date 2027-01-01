@@ -1,0 +1,19 @@
+{
+  "grinding": {
+    "inherit": 0.5, "eject_mps": [0, 0], "eject_power": 0, "carry_deg": 0, "patch_m": [0, 0], "bunch": 0, "bunch_hz": 500, "cone_deg": 9, "yaw_deg": 0, "lift_deg": 0, "speed_scale": [0.35, 1],
+    "radius_m": [5e-6, 36e-6], "radius_power": 2.2, "density": 7800, "drag_scale": 1, "swerve": 0.04,
+    "start_k": [1050, 1300], "peak_k": [2000, 2300], "wobble_k": 60, "burn_m2_per_s": 1e-8, "burn_spread": 0.4,
+    "carbon": 0.2, "burst_mps": [6, 35], "restitution": 0.42, "friction": 0.25, "wind_mps": [0, 0, 0], "emission_ev": 0, "tint": [1, 1, 1], "cast_light_ev": 0
+  },
+  "stainless": {"start_k": [900, 1200], "peak_k": [1750, 1950], "carbon": 0.03, "speed_scale": [0.25, 0.8]},
+  "cast_iron": {"peak_k": [1800, 2000], "carbon": 0.8, "burst_mps": [4, 15], "speed_scale": [0.2, 0.6]},
+  "tool_steel": {"carbon": 1.0},
+  "spatter": {
+    "inherit": 0, "eject_mps": [0.6, 2.4], "eject_power": -1, "cone_deg": 75, "radius_m": [50e-6, 500e-6], "radius_power": 2, "swerve": 0.02,
+    "start_k": [2100, 2500], "peak_k": [1900, 2200], "wobble_k": 40, "burn_m2_per_s": 5e-8, "carbon": 0.05, "restitution": 0.35, "friction": 0.35
+  },
+  "ember": {
+    "inherit": 0.3, "eject_mps": [0.3, 2], "eject_power": -0.5, "cone_deg": 60, "radius_m": [0.3e-3, 2e-3], "radius_power": 2, "density": 250, "swerve": 0.5,
+    "start_k": [1150, 1340], "peak_k": [1020, 1340], "wobble_k": 70, "burn_m2_per_s": 5e-7, "carbon": 0, "restitution": 0.1, "friction": 0.6
+  }
+}

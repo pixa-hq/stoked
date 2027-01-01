@@ -1,0 +1,18 @@
+[package]
+name = "stoked-io"
+description = "Files of Stoked, and everything that talks to Blender."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+stoked-core.workspace = true
+blake3.workspace = true
+stoked-sim.workspace = true
+png.workspace = true

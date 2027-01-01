@@ -1,0 +1,8 @@
+{"shot": "NAME.json", "last": 40, "checks": [
+  {"what": "no warning", "value": "warnings", "max": 0, "from": "physics", "if_not": "what the warning says; the pieces are the `fracture` step's, the joints the `rigid` step's"},
+  {"what": "nothing is loaded beyond its strength before a charge goes off", "value": "fall/standing/over", "max": 0, "from": "physics", "if_not": "`strength` of the `rigid` step: that of the real material"},
+  {"what": "the wall stands until the first charge", "value": "breaks amount", "frame": 11, "max": 0, "from": "physics", "if_not": "`frame` of the first of the `charges`; then `strength`"},
+  {"what": "the charges open it", "value": "breaks amount", "min": 50, "from": "physics", "if_not": "the box of the `charges` (`min`, `max`) must reach past the wall; then `push`"},
+  {"what": "pieces come out", "value": "pieces moved", "min": 30, "from": "physics", "if_not": "`push` of the `charges`; then a lower `toughness`"},
+  {"what": "blows are worked out to the end", "value": "fall/unsolved", "max": 0.06, "from": "physics", "if_not": "`rounds` twice as many; then `steps`"}
+]}

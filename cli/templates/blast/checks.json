@@ -1,0 +1,5 @@
+{"shot": "NAME.json", "last": 30, "checks": [
+  {"what": "no warning", "value": "warnings", "max": 0, "from": "physics", "if_not": "what the warning says; if it names no setting, `steps`"},
+  {"what": "the charge gives off smoke", "value": "gas blast.metal amount", "min": 1, "from": "physics", "if_not": "`x`, `y` in `controls`: the charge must lie in the box; then `soot`"},
+  {"what": "the cloud climbs", "value": "gas blast.metal height", "frame": 30, "min": 5, "from": "physics", "if_not": "`rise` in `controls`; then `swell`"}
+]}

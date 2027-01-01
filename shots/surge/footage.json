@@ -1,0 +1,21 @@
+{
+  "film": {
+    "title": "Crashing waves in the San Juan Islands (40007700135)",
+    "page": "https://commons.wikimedia.org/wiki/File:Crashing_waves_in_the_San_Juan_Islands_(40007700135).webm",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Crashing_waves_in_the_San_Juan_Islands_%2840007700135%29.webm",
+    "bytes": 49572294,
+    "sha1": "bbf845f9b1cc29e62fe68f76444effeb3dcbd03e"
+  },
+  "by": "Bureau of Land Management Oregon and Washington",
+  "licence": "Public domain",
+  "public_domain": true,
+  "record": "Commons; first published at https://www.flickr.com/photos/blmoregon/40007700135",
+  "used": {"from_s": 0.5, "seconds": 13.0, "fps": 30},
+  "clip": {
+    "path": "match/clip.mp4",
+    "bytes": 54798134,
+    "sha256": "475852658bbffb96cba387f0b616d293ca9aab3b486d9fe87bf9c4c6650fad08"
+  },
+  "from_film": ["match/plate.png"],
+  "without_film": "Draws as it is."
+}

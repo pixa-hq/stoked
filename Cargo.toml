@@ -1,0 +1,51 @@
+[workspace]
+resolver = "3"
+members = ["core", "sim", "render", "io", "rigs", "measure", "cli", "nvidia"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+license = "Apache-2.0"
+repository = "https://github.com/pixa-hq/stoked"
+# The crates are parts of one program. None is published by itself.
+publish = false
+
+[workspace.dependencies]
+stoked-core = { path = "core" }
+stoked-sim = { path = "sim" }
+stoked-render = { path = "render" }
+stoked-io = { path = "io" }
+stoked-rigs = { path = "rigs" }
+stoked-measure = { path = "measure" }
+stoked-nvidia = { path = "nvidia" }
+serde = { version = "1", features = ["derive"] }
+# Takes are compared bit for bit after a trip through disk.
+serde_json = { version = "1", features = ["float_roundtrip"] }
+glam = { version = "0.30", features = ["serde", "libm"] }
+libm = "0.2"
+rayon = "1"
+blake3 = "1"
+png = "0.18"
+clap = { version = "4", features = ["derive"] }
+
+# Clippy's advice that does not suit numerical code. Everything else it says is followed, or allowed at the spot with a reason.
+[workspace.lints.clippy]
+chunks_exact_to_as_chunks = "allow"  # as good, and known to every reader
+collapsible_if = "allow"             # conditions that ask different things may stand apart
+neg_cmp_op_on_partial_ord = "allow"  # `!(x > 0.0)` is meant: it also catches numbers that are not numbers
+needless_range_loop = "allow"        # one index often walks through several arrays
+too_many_arguments = "allow"         # a kernel takes what it takes
+type_complexity = "allow"            # tuples that live for a few lines
+
+# Simulation tests are unusable without optimisation.
+[profile.dev]
+opt-level = 2
+[profile.release]
+debug = "line-tables-only"
+# For everybody who uses the program and does not change it: `cargo build --profile final`. All crates are compiled as one: 113 s in place of 70 to build, up to 6 % less of the
+# processor's time, the same bits. A panic unwinds as in `release`: what cleans up after itself still does.
+[profile.final]
+inherits = "release"
+lto = "fat"
+codegen-units = 1

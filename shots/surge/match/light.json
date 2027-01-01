@@ -1,0 +1,22 @@
+{
+ "horizon": [
+  0.08383596688508987,
+  0.0865771472454071,
+  0.0993659719824791
+ ],
+ "zenith": [
+  0.4170409302145334,
+  0.41052449987874284,
+  0.47527191670448066
+ ],
+ "ground": 0.3,
+ "format": "stoked.light/1",
+ "sun": null,
+ "exposure": 1.0,
+ "overhead": "seen",
+ "notes": [
+  "values read back from set.blend on 2026-12-28; measuring the new plate gives about 2.5 (horizon) and 3 times (zenith) as much, but the water was judged right with these",
+  "sky found on 14 percent of the picture",
+  "no `shadow` given, so no sun: right for an overcast day"
+ ]
+}

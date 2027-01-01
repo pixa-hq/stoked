@@ -1,0 +1,22 @@
+{
+  "film": {
+    "title": "Avalanche on Mount Rainier",
+    "page": "https://commons.wikimedia.org/wiki/File:Avalanche_on_Mount_Rainier.webm",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Avalanche_on_Mount_Rainier.webm",
+    "bytes": 38861781,
+    "sha1": "eab8f009cfb656b7b5d6345cd092220cd534bfde"
+  },
+  "by": "U.S. National Park Service",
+  "licence": "Public domain",
+  "public_domain": true,
+  "record": "Commons: work of a National Park Service employee. The film was taken there from https://archive.org/details/WaSeUMC8399FireandIceCorrected",
+  "used": {"from_s": 54.8, "seconds": 13.0, "fps": 24},
+  "clip": {
+    "path": "match/clip.mp4",
+    "bytes": 37512322,
+    "sha256": "28aca67b8440e8ca349b370333c1701c7480f27ef3659d79c11153fd5aa55e43"
+  },
+  "from_film": ["match/plate.png", "match/plate_view.png", "match/check.png", "match/clean.npy", "match/tracks.npz"],
+  "only_with_clip": ["match/clean.npy", "match/check.png", "match/plate_view.png", "match/tracks.npz"],
+  "without_film": "Draws as it is."
+}

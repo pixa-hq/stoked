@@ -1,0 +1,6 @@
+{"shot": "NAME.json", "last": 24, "checks": [
+  {"what": "no warning", "value": "warnings", "max": 0, "from": "physics", "if_not": "what the warning says; if it names no setting, `cell`"},
+  {"what": "there is water", "value": "water amount", "min": 1, "from": "physics", "if_not": "`pools` in the header must name the object that is the water, and the box must hold it"},
+  {"what": "no cell is crammed with water", "value": "water/fullest_cell", "max": 128, "from": "physics", "if_not": "walls at least two cells thick, or a smaller `cell`"},
+  {"what": "every pressure is solved", "value": "water/pressure_unfinished_steps", "max": 0, "from": "physics", "if_not": "`cell` 5 % larger or smaller"}
+]}

@@ -1,0 +1,110 @@
+{
+  "rig": "builtin/sparks@1",
+  "does": "Finds contact between two animated surfaces and throws hot fragments along the surface velocity there.",
+  "controls": {
+    "kind": "What burns: grinding (mild steel, the default), stainless, cast_iron, tool_steel, spatter (welding drops), ember (glowing char). A kind is only a set of values for the controls below, kept in core/src/sparks.json; anything set in the shot wins.",
+    "source / against": "Object paths. `source` moves; its surface speed, including spin, launches the sparks.",
+    "contact_distance_m": "Surfaces closer than this count as touching.",
+    "birth_windows": "[[first frame, last frame, exact births], ...]. Both frames inclusive, ordered, no overlaps. Births land only while touching.",
+    "inherit": "Fraction of surface speed kept at launch, 0 to 10. Keyable.",
+    "speed_scale": "[min, max] random multiplier on launch speed; may exceed 1.",
+    "eject_mps / eject_power": "[min, max] speed straight off the surface, whatever the source does, for a drop of middle size; times (size / middle size) to this power. For spatter and embers.",
+    "carry_deg": "A spinning wheel carries chips along before it lets go: mean angle of the ride. Opens a one-sided fan. Keyable.",
+    "patch_m": "[along, across] the way the source moves: size of the contact in meters. Sparks start all over it, so their paths cross instead of fanning from one point. A disc cutting through a tube wall: about [0.01, 0.03]. 0: one point.",
+    "bunch": "0 to 1, share of sparks that leave in bunches of very different size, near each other in time, place and direction: gaps and clumps that change every frame. Keyable. Real grinding: 0.5 to 0.9.",
+    "bunch_hz": "Bunches a second. Fewer means a wilder, more uneven stream.",
+    "cone_deg": "Spread around the fan's axis, 0 to 90: a bell curve, dense in the middle, with six sparks in seven inside this angle. Keyable.",
+    "yaw_deg": "Swings the fan about the contact normal; positive is counterclockwise seen from outside. Default 0. Keyable.",
+    "lift_deg": "Raises the fan off the surface, -90 to 90. Default 0. Keyable.",
+    "radius_m": "[min, max], TRUE size of the drop: 5 to 36 micrometers for grinding. Air drag, warming, burning time and light all follow from it, so do not enlarge it to make sparks brighter; use emission_ev.",
+    "radius_power": "How much rarer big drops are. 1: all sizes equally often; 3: mostly small.",
+    "density / drag_scale": "kg/m3, and a multiplier on air drag.",
+    "swerve": "How strongly uneven, spinning grains leave their line as the air slows them. 0: never.",
+    "start_k / peak_k / wobble_k": "[min, max] kelvin at birth and while burning, and how far the heat flutters. A spark leaves the wheel dull, swells within milliseconds and ends suddenly. 100 K more is about twice the light.",
+    "burn_m2_per_s / burn_spread": "A drop burns for radius squared over this, give or take the spread.",
+    "carbon": "Percent of carbon, the one dial for bursts. 0: none; 0.1: mild steel, about one small sprig a drop; 0.35: about two on the way, and most big drops end in a burst (fits film of a steel tube being cut); 1: three, and tufts with second bursts. Keyable.",
+    "burst_mps": "[min, max] speed of the pieces of a burst.",
+    "restitution / friction": "Bounce and Coulomb friction, both 0 to 1.",
+    "wind_mps": "[x, y, z] constant wind.",
+    "emission_ev": "Brightness in stops. 0 suits a set where 1 is about a white card in a lit room; a dark set filmed with an open lens needs 3 to 6. Keyable.",
+    "cast_light_ev": "Extra stops of light on the set only. 0 is what the sparks really give. Keyable. Preview only: a host that renders the export computes its own.",
+    "thin": "[{born_from_frame, remove_fraction}]. Removes exactly floor(N * fraction); survivors are untouched."
+  },
+  "program": {
+    "does": "Optional per-particle expressions, evaluated once at birth. Each sees the rig's own values, never another output's result.",
+    "example_burst_then_settle": {
+      "let.calm": "smoothstep(0.2, 0.42, contact_age_s)",
+      "speed_mps": "speed_mps * mix(1.6, 0.8, calm)",
+      "lift_deg": "lift_deg + mix(40 * u1 * u1, 0, calm)",
+      "gain": "mix(1 + 2 * u2, 0.6, calm)",
+      "carbon": "mix(0.8, 0.15, calm)"
+    },
+    "let": "\"let.name\": \"expr\" defines a shared value, usable as `name` in every output.",
+    "write_and_read": {
+      "speed_mps": "launch speed, m/s; already randomized by speed_scale",
+      "burn_s": "seconds until it bursts or starts to cool; arrives from its size, and follows radius_m if you leave it out",
+      "radius_m": "meters; already randomized by radius_m",
+      "drag_scale": "1 is air",
+      "yaw_deg / lift_deg": "direction of the fan's AXIS, degrees; arrives as the control's value, the same for every spark. The random cone_deg offset is added afterwards, so use u0-u3 here to widen the fan.",
+      "gain": "linear brightness multiplier; arrives as 1. Size and heat already make sparks differ; emission_ev is applied on top.",
+      "restitution / carbon": "arrive as the control's value",
+      "peak_k": "kelvin while burning; already randomized"
+    },
+    "read_only": {
+      "u0 u1 u2 u3": "independent uniform randoms in [0, 1), fixed per spark",
+      "frame": "birth frame, fractional",
+      "contact_age_s": "seconds since this touch began",
+      "surface_speed_mps": "speed of the source surface at the contact"
+    },
+    "functions": "+ - * / < > ( ) sin cos exp log sqrt abs floor pow min max step(edge, x) clamp(x, lo, hi) mix(a, b, t) smoothstep(lo, hi, x)"
+  },
+  "retime": "Shot-level `offset_frames: {\"/Set/Grinder\": 4}` delays an object and its children. Move birth_windows to match.",
+  "edit_paths": "`--set` uses JSON Pointer. Write / inside a key as ~1: /offset_frames/~1Set~1Grinder=4",
+  "feedback": "`run` and `patch` report a four-frame `timeline` of births, speed, spread, gain and life. Read it before rendering.",
+  "keyframes": {
+    "does": "Any keyable control takes [[frame, value], ...]: linear between keys, held outside them, sampled when each spark is born.",
+    "example_burst_then_settle": {
+      "cone_deg": [
+        [
+          1013,
+          40
+        ],
+        [
+          1021,
+          8
+        ]
+      ],
+      "inherit": [
+        [
+          1013,
+          0.38
+        ],
+        [
+          1021,
+          0.2
+        ]
+      ],
+      "emission_ev": [
+        [
+          1013,
+          1
+        ],
+        [
+          1021,
+          -0.3
+        ]
+      ]
+    }
+  },
+  "layers": "`effects` takes any number of named entries. `--thin '*:1041:0.5'` thins across all of them with one exact count.",
+  "look": {
+    "does": "Shot-level `look` develops the picture.",
+    "exposure": "default 2.2",
+    "haze": "default 1",
+    "film": "0 to 1, softness and grain",
+    "white": "[r, g, b]",
+    "video": "true: each color clips on its own as in a video camera, so hot orange goes yellow, then white. Default false: film",
+    "soft_px": "width of a point of light, in pixels at 1080 lines: 0.4 sharp, 0.8 to 1.2 like small cameras and web video"
+  },
+  "shutter": "Shot-level `shutter_frames` sets how long streaks are: speed times open time. Cameras in daylight often stay open 1/500 s or less, [-0.03, 0.03] at 30 frames."
+}

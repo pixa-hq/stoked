@@ -1,0 +1,6 @@
+{"shot": "flag.json", "last": 60, "checks": [
+  {"what": "no edge goes through a surface", "value": "flag/crossed", "max": 0, "from": "physics", "if_not": "`steps` twice as many; then `thickness`"},
+  {"what": "as few contacts are left out as were", "value": "flag/dropped_contacts", "max": 84, "from": "spread", "if_not": "a smaller `thickness`, so that fewer points are in reach"},
+  {"what": "it flies as high as it did", "value": "cloth height", "frame": 60, "min": 4.229, "max": 4.433, "from": "spread", "if_not": "`speed` of the `wind`"},
+  {"what": "it beats as fast as it did", "value": "cloth fastest", "min": 6.9, "max": 11.3, "from": "spread", "if_not": "`speed` of the `wind`; then `cling`"}
+]}

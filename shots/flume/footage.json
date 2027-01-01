@@ -1,0 +1,19 @@
+{
+  "film": {
+    "title": "Debris-flow flume, 11 April 2024: water flood over bare bed (three views; the third is the pad)",
+    "page": "https://pubs.usgs.gov/of/2007/1315/",
+    "file": "https://pubs.usgs.gov/of/2007/1315/videos/2024/2024_04_11_AD.mp4",
+    "bytes": 157884902
+  },
+  "by": "U.S. Geological Survey",
+  "licence": "Public domain (work of the U.S. Geological Survey)",
+  "public_domain": true,
+  "record": "USGS Open-File Report 2007-1315, the list of 2024 experiments.",
+  "clip": {
+    "path": "match/clip.mp4",
+    "bytes": 2107203,
+    "sha256": "b4d7fd243c1effa10cb7e7c058c5e63fb836cd88c4eab5566ceaae1c25cb042c"
+  },
+  "from_film": ["match/plate.png", "match/sunny.npy"],
+  "without_film": "Draws as it is."
+}

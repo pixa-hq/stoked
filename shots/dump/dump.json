@@ -1,0 +1,20 @@
+{
+  "scene": "set.blend",
+  "look": {"exposure": 1.0, "haze": 1.0, "glare": 0, "shutter": 0.5},
+  "steps": {
+    "soil": {
+      "do": "grains", "cell": 0.045, "min": [-6.0, -3.4, -0.3], "size": [14.0, 9.0, 8.0], "grip": 1.0, "rubs": {"/Set/Pin/*": {"grip": 0.6, "slip": 0.38}}, "dust": 1.0,
+      "on": ["/Set/Pin/Body", "/Set/Pin/Front", "/Set/Pin/Canopy", "/Set/Ground", "/Set/Ground far", "/Set/Old pile", "/Set/Wheel near rear", "/Set/Wheel far rear", "/Set/Wheel near middle", "/Set/Wheel far middle", "/Set/Rear frame"],
+      "from": {"load": {
+        "of": ["/Set/Pin/Load"],
+        "is": {"like": "soil", "angle": 48, "flowing": 35.5, "bond": 3000, "brittle": 0.05, "uneven": 0.9, "lump": 0.3, "spread": 0.8, "grain": 0.008, "fine": 0.0015},
+        "color": [0.048, 0.0255, 0.0125], "inside": [0.0205, 0.0064, 0.00092], "crust": 0.12, "dry": 0.1, "wears": 0.3
+      }, "toe": {
+        "of": ["/Set/Pin/Toe"],
+        "is": {"like": "soil", "angle": 32, "flowing": 28, "bond": 0, "uneven": 0.9, "spread": 0.8},
+        "color": [0.0205, 0.0064, 0.00092]
+      }}
+    },
+    "dust": {"do": "gas", "program": "dust.metal"}
+  }
+}

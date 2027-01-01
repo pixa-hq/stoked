@@ -1,0 +1,36 @@
+# What a machine without a graphics card can check: that everything compiles without warnings, that the documentation builds,
+# and the tests of the crates that only calculate on the processor. The tests of the simulators and the renderer need a card:
+# run them on your own machine before you send a change, as CONTRIBUTING.md says.
+name: check
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+env:
+  CARGO_TERM_COLOR: always
+jobs:
+  linux:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      RUSTFLAGS: -D warnings
+      RUSTDOCFLAGS: -D warnings
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup toolchain install stable --profile minimal --component clippy,rustfmt && rustup default stable
+      # stoked-measure reads clips through ffmpeg.
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg
+      - run: cargo fmt --all --check
+      - run: cargo clippy --locked --workspace --all-targets
+      - run: cargo doc --locked --workspace --no-deps
+      - run: cargo test --locked --release -p stoked-core -p stoked-measure
+  mac:
+    # Compiles the Metal side. Nothing is run there, and a warning does not stop it.
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup toolchain install stable --profile minimal && rustup default stable
+      - run: cargo check --locked --workspace --all-targets

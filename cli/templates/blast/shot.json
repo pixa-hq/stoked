@@ -1,0 +1,5 @@
+{
+  "scene": "set.blend",
+  "look": {"exposure": 0.95, "haze": 0.5, "film": 0.3, "shutter": 0.5},
+  "steps": {"blast": {"do": "gas", "program": "blast.metal"}}
+}

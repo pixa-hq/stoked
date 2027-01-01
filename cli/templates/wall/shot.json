@@ -1,0 +1,17 @@
+{
+  "scene": "set.blend",
+  "look": {"exposure": 0.95, "haze": 0.4, "film": 0.3, "shutter": 0.5},
+  "steps": {
+    "pieces": {"do": "fracture", "of": ["/Set/Wall*", "/Set/Bar*"], "size": 0.42, "seed": 4, "uneven": 0.7, "inside": [1.25, 1.2, 1.15], "rough": 0.02, "whole": ["/Set/Bar*"]},
+    "fall": {
+      "do": "rigid", "pieces": "pieces", "on": ["/Set/Ground", "/Set/Post*", "/Set/Beam"],
+      "density": 2000, "strength": 6e5, "shear": 9e5, "toughness": 0.01, "friction": 0.65, "rounds": 12,
+      "dusty": {"/Set/Bar*": 0},
+      "charges": [
+        {"frame": 12, "min": [-5.7, -0.2, 0.2], "max": [-2.2, 0.5, 4.9], "from": [-3.9, 3.0, 1.6], "push": 13, "gas": 70, "lasts": 0.3},
+        {"frame": 34, "min": [2.5, -0.2, 0.0], "max": [5.6, 0.5, 4.2], "from": [4.1, 2.6, 1.2], "push": 10, "gas": 45, "lasts": 0.25}
+      ]
+    },
+    "dust": {"do": "gas", "program": "dust.metal"}
+  }
+}

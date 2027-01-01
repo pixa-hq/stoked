@@ -1,0 +1,10 @@
+{
+  "scene": "step.blend",
+  "look": {"exposure": 0.8, "haze": 0.3},
+  "steps": {
+    "snow": {
+      "do": "grains", "cell": 0.01, "grip": 0.05,
+      "from": {"snow": {"of": ["/Set/Snow"], "is": "powder_snow", "color": [0.968, 0.975, 0.983]}}
+    }
+  }
+}

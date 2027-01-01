@@ -1,0 +1,4 @@
+{"shot": "NAME.json", "last": 20, "checks": [
+  {"what": "no warning", "value": "warnings", "max": 0, "from": "physics", "if_not": "what the warning says; if it names no setting, `steps`"},
+  {"what": "it burns and smokes", "value": "gas fire.metal amount", "min": 1, "from": "physics", "if_not": "`feed` in `controls`; then `soot`"}
+]}

@@ -1,0 +1,7 @@
+{"shot": "frameblast.json", "last": 131, "points": "tracks.json", "checks": [
+  {"what": "hardly a piece moves before the first charge", "value": "pieces moved", "frame": 30, "max": 98, "from": "spread", "if_not": "`stronger` of the part that sags"},
+  {"what": "it falls as close to the film as it did", "value": "film/mean_miss_px", "max": 13.3, "from": "spread", "if_not": "`frame` of the `charges`: when each column line is cut"},
+  {"what": "it breaks up as it did", "value": "breaks amount", "min": 2510, "max": 2569, "from": "spread", "if_not": "`toughness`"},
+  {"what": "it comes down as fast as it did", "value": "pieces height", "frame": 131, "min": 16.17, "max": 16.71, "from": "spread", "if_not": "`crush`"},
+  {"what": "blows are worked out to the end", "value": "fall/unsolved", "max": 0.06, "from": "physics", "if_not": "`rounds` twice as many; then `steps`"}
+]}

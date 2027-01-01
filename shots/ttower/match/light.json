@@ -1,0 +1,21 @@
+{
+ "horizon": [
+  0.19961894261798246,
+  0.21406540492628517,
+  0.21896100746638017
+ ],
+ "zenith": [
+  0.23305615004099353,
+  0.22756850848092938,
+  0.23654866123369733
+ ],
+ "ground": 0.3,
+ "format": "stoked.light/1",
+ "sun": null,
+ "exposure": 1.0,
+ "overhead": "seen",
+ "notes": [
+  "sky found on 34 percent of the picture",
+  "no `shadow` given, so no sun: right for an overcast day"
+ ]
+}

@@ -1,0 +1,318 @@
+{
+ "scene": "set.blend",
+ "look": {
+  "exposure": [
+   [
+    1,
+    1
+   ],
+   [
+    60,
+    1
+   ],
+   [
+    100,
+    0.975
+   ],
+   [
+    150,
+    0.968
+   ],
+   [
+    165,
+    0.885
+   ],
+   [
+    200,
+    0.835
+   ],
+   [
+    216,
+    0.825
+   ]
+  ],
+  "haze": 1.0
+ },
+ "steps": {
+  "pieces": {
+   "do": "fracture",
+   "of": [
+    "/Set/Tower/Chord*",
+    "/Set/Tower/Post*",
+    "/Set/Tower/Cross*",
+    "/Set/Tower/EndChord*",
+    "/Set/Tower/EndPost*",
+    "/Set/Tower/EndCross*",
+    "/Set/Tower/Core*",
+    "/Set/Tower/Panel*",
+    "/Set/Tower/Leg*",
+    "/Set/Tower/Deck*",
+    "/Set/Tower/Nest*",
+    "/Set/Tower/Tray*",
+    "/Set/Tower/Row*"
+   ],
+   "size": 20,
+   "whole": [
+    "/Set/Tower/Chord*",
+    "/Set/Tower/Post*",
+    "/Set/Tower/Cross*",
+    "/Set/Tower/EndChord*",
+    "/Set/Tower/EndPost*",
+    "/Set/Tower/EndCross*",
+    "/Set/Tower/Core*",
+    "/Set/Tower/Panel*",
+    "/Set/Tower/Leg*",
+    "/Set/Tower/Deck*",
+    "/Set/Tower/Nest*",
+    "/Set/Tower/Tray*",
+    "/Set/Tower/Row*"
+   ]
+  },
+  "fall": {
+   "do": "rigid",
+   "pieces": "pieces",
+   "on": [
+    "/Set/Site/Ground",
+    "/Set/Site/Ridge",
+    "/Set/Site/Containers",
+    "/Set/Site/Blue"
+   ],
+   "strength": 25000000.0,
+   "shear": 40000000.0,
+   "toughness": 0.1,
+   "steps": 12,
+   "rounds": 10,
+   "friction": 0.9,
+   "riders": [
+    "/Set/Look/Core*",
+    "/Set/Look/PanelFace*",
+    "/Set/Look/LegRung*",
+    "/Set/Look/DeckEdge*",
+    "/Set/Look/Sticks*",
+    "/Set/Look/RowBar*",
+    "/Set/Look/Bar*"
+   ],
+   "charges": [
+    {
+     "frame": 6,
+     "min": [
+      -40,
+      0,
+      19.8
+     ],
+     "max": [
+      40,
+      30,
+      20.6
+     ],
+     "push": 0
+    },
+    {
+     "frame": 6,
+     "of": [
+      "/Set/Tower/Panel*"
+     ],
+     "min": [
+      -20,
+      0,
+      18.8
+     ],
+     "max": [
+      20,
+      30,
+      22
+     ],
+     "push": 2.5
+    },
+    {
+     "frame": 140,
+     "of": [
+      "/Set/Tower/Nest*"
+     ],
+     "min": [
+      -60,
+      -60,
+      10
+     ],
+     "max": [
+      60,
+      60,
+      60
+     ],
+     "push": 1.6
+    }
+   ],
+   "skins": [
+    "/Set/Look/Truss*",
+    "/Set/Look/LegBars*",
+    "/Set/Look/DeckFace*",
+    "/Set/Look/DeckParts*",
+    "/Set/Look/DeckBackParts*",
+    "/Set/Look/Pipes*",
+    "/Set/Look/Stairs*"
+   ],
+   "tear": 0.5,
+   "stretch": 2,
+   "stronger": {
+    "/Set/Tower/Chord*": 8,
+    "/Set/Tower/Post*": 8,
+    "/Set/Tower/Cross*": 6,
+    "/Set/Tower/EndChord*": 5.5,
+    "/Set/Tower/EndPost*": 6,
+    "/Set/Tower/EndCross*": 6,
+    "/Set/Tower/Leg*": 10,
+    "/Set/Tower/Deck*": 10,
+    "/Set/Tower/Core*": 4,
+    "/Set/Tower/Tray*": 10,
+    "/Set/Tower/Row*": 20
+   },
+   "steel": {
+    "/Set/Tower/Chord*": 0.15,
+    "/Set/Tower/Post*": 0.12,
+    "/Set/Tower/Cross*": 0.01,
+    "/Set/Tower/EndChord*": 0.12,
+    "/Set/Tower/EndPost*": 0.2,
+    "/Set/Tower/EndCross*": 0.05,
+    "/Set/Tower/Leg*": 0.02,
+    "/Set/Tower/Deck*": 0.3,
+    "/Set/Tower/Core*": 0.3,
+    "/Set/Tower/Tray*": 0.3
+   },
+   "joints": [
+    {
+     "between": [
+      "/Set/Tower/Panel*",
+      "/Set/Tower/Core*"
+     ],
+     "times": 0.004,
+     "steel": 0
+    },
+    {
+     "between": [
+      "/Set/Tower/Core.5",
+      "/Set/Site/Ridge"
+     ],
+     "times": 0.02,
+     "steel": 0.2
+    }
+   ],
+   "dusty": {
+    "/Set/Tower/EndChord*": 0,
+    "/Set/Tower/EndPost*": 0,
+    "/Set/Tower/EndCross*": 0,
+    "/Set/Tower/Chord*": 0,
+    "/Set/Tower/Post*": 0,
+    "/Set/Tower/Cross*": 0,
+    "/Set/Tower/Leg*": 0,
+    "/Set/Tower/Deck*": 0,
+    "/Set/Tower/Nest*": 0,
+    "/Set/Tower/Tray*": 0,
+    "/Set/Tower/Row*": 0
+   },
+   "debris": {
+    "most": 600
+   }
+  },
+  "dust": {
+   "do": "gas",
+   "program": "dust.metal"
+  },
+  "shreds": {
+   "do": "fracture",
+   "of": [
+    "/Set/Tower/Tarp",
+    "/Set/Tower/Strip*",
+    "/Set/Tower/Lining"
+   ],
+   "size": 0.24,
+   "seed": 4,
+   "whole": [
+    "/Set/Tower/Strip*",
+    "/Set/Tower/Lining"
+   ]
+  },
+  "tear": {
+   "do": "rigid",
+   "pieces": "shreds",
+   "on": [
+    "/Set/Site/TarpRail",
+    "/Set/Site/Ground",
+    "/Set/Site/Containers"
+   ],
+   "strength": 1000000.0,
+   "shear": 1000000.0,
+   "density": 300,
+   "steps": 4,
+   "rounds": 4,
+   "dusty": {
+    "/Set/Tower/Tarp": 0
+   },
+   "charges": [
+    {
+     "frame": 6,
+     "min": [
+      -10,
+      0,
+      10
+     ],
+     "max": [
+      14,
+      12,
+      30
+     ],
+     "push": 6,
+     "of": [
+      "/Set/Tower/Tarp"
+     ]
+    },
+    {
+     "frame": 11,
+     "min": [
+      -10,
+      0,
+      10
+     ],
+     "max": [
+      14,
+      12,
+      20.6
+     ],
+     "push": 0,
+     "crush": true,
+     "dust": 0,
+     "of": [
+      "/Set/Tower/Tarp"
+     ]
+    },
+    {
+     "frame": 19,
+     "of": [
+      "/Set/Tower/Strip*",
+      "/Set/Tower/Lining"
+     ],
+     "min": [
+      -20,
+      0,
+      10
+     ],
+     "max": [
+      20,
+      12,
+      30
+     ],
+     "push": 4
+    }
+   ],
+   "riders": [
+    "/Set/Look/Strip*"
+   ],
+   "skins": [
+    "/Set/Look/TarpSheet"
+   ]
+  },
+  "sides": {
+   "do": "gas",
+   "program": "sides.metal"
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+  "film": {
+    "title": "Articulated hauler dump truck",
+    "page": "https://commons.wikimedia.org/wiki/File:Articulated_hauler_dump_truck.webm",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/7/72/Articulated_hauler_dump_truck.webm",
+    "bytes": 76716715,
+    "sha1": "d03603d34c96b7a8c3ca7cb52118c8c60ee868df"
+  },
+  "by": "Wikideas1",
+  "licence": "CC0 1.0",
+  "public_domain": true,
+  "record": "Commons",
+  "used": {"from_s": 14.0, "seconds": 10.0, "fps": 24},
+  "from_film": [],
+  "without_film": "Cannot be drawn until match/plates.py has made plates/ from the film; REFERENCE.md has the command."
+}

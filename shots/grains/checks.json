@@ -1,0 +1,6 @@
+{"shot": "pour.json", "last": 48, "checks": [
+  {"what": "no warning", "value": "warnings", "max": 0, "from": "physics", "if_not": "what the warning says; if it names no setting, `cell`"},
+  {"what": "no grain is lost", "value": "sand/left", "max": 0, "from": "physics", "if_not": "`size` of the box, larger"},
+  {"what": "as much runs out as did", "value": "grains amount", "min": 37670, "max": 38440, "from": "spread", "if_not": "`speed` of the spout; then `pour`"},
+  {"what": "it falls and heaps up as it did", "value": "grains height", "frame": 48, "min": 0.3875, "max": 0.3954, "from": "spread", "if_not": "`angle` of `dry_sand`; then `grip`"}
+]}

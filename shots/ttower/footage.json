@@ -1,0 +1,20 @@
+{
+  "film": {
+    "title": "MSFC Demolition T Stand Dynamic Test Stand Broll",
+    "page": "https://images.nasa.gov/details/MSFC_Demolition_T_Stand_Dynamic_Test_Stand_Broll_wsound",
+    "file": "https://images-assets.nasa.gov/video/MSFC_Demolition_T_Stand_Dynamic_Test_Stand_Broll_wsound/MSFC_Demolition_T_Stand_Dynamic_Test_Stand_Broll_wsound~orig.mp4"
+  },
+  "by": "NASA Marshall Space Flight Center, 10 January 2026",
+  "licence": "Public domain",
+  "public_domain": true,
+  "record": "NASA says that its films generally are not subject to copyright in the United States, and asks to be named as the source: https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "used": {"between_s": [9, 29], "seconds": 9.0, "fps": 24},
+  "clip": {
+    "path": "match/clip.mp4",
+    "bytes": 27321222,
+    "sha256": "a4b41eb0bc012bed6f7cb473fc42f329caa5c9dc18ab311a2b76112ada44dae9"
+  },
+  "from_film": ["match/plate.png", "match/front.png", "match/plate_view.png", "match/front_view.png", "match/tracks.npz"],
+  "only_with_clip": ["match/plate_view.png", "match/front_view.png", "match/tracks.npz"],
+  "without_film": "Draws as it is."
+}
